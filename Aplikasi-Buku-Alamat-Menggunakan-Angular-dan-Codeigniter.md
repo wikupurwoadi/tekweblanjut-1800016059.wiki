@@ -102,61 +102,51 @@ Modul Toolbar sudah dimasukkan pada tahap pertama. Selanjutnya adalah memasukkan
 
 Gambar di atas adalah hasil setelah melakukan dua langkah penerapan komponen desain.Dua langkah tersebut merupakan posedur umum untuk memasukkan komponen kedalam desain aplikasi yang akan dibuat. Selebihnya Anda dapat memasukkan komponen sesuai dengan kebutuhan dengan melihat referensi di situs resmi Material Desain untuk Angular (http://material.angular.io).
 
-6. Membuat Desain UI
+### 6. Membuat Desain UI
+
 Desain User Interface (UI) yang akan kita buat adalah seperti pada gambar berikut:
- 
 
 ![image](https://user-images.githubusercontent.com/62318660/80226075-1c764f80-8676-11ea-8ec0-f945c8867d46.png)
+
 Pembuatan desain UI seperti tampilan diatas adalah menggunakan komponen-komponen pada Material Desain. Pada kasus ini kita belum menggunakan skema otentikasi. Artinya, pengguna tidak memerlukan login terlebih dahulu untuk dapat menggunakan aplikasi.
+
 Alur aktivitas yang akan kita buat adalah sebagai berikut:
-1.	Pengguna menekan tombol Tambah Alamat untuk membuat alamat baru kemudian sistem membuka dialog yang berisi formulir data alamat.
-2.	Setiap daftar alamat berisi 3 menu yaitu DETAIL, EDIT, dan DELETE. Menu detail akan membuka dialog detail alamat. Menu Edit akan membuka dialog edit data. Menu delete akan membuka dialog konfirmasi penghapusan data.
+1. Pengguna menekan tombol Tambah Alamat untuk membuat alamat baru kemudian sistem membuka dialog yang berisi formulir data alamat.
+2. Setiap daftar alamat berisi 3 menu yaitu DETAIL, EDIT, dan DELETE. Menu detail akan membuka dialog detail alamat. Menu Edit akan membuka dialog edit data. Menu delete akan membuka dialog konfirmasi penghapusan data.
 
-7. Membuat Toolbar
-Modul komponen toolbar sudah dimasukkan pada tahap sebelum ini. Sekarang kita akan tambahkan tombol Buat Alamat yang diletakkan pada sisi kanan Toolbar. Untuk membuatnya ikuti langkah berikut:
-1.	Tambahkan CSS pada file app.component.css dengan kode berikut ini:
+### 7. Membuat Toolbar
 
- 
+Modul komponen toolbar sudah dimasukkan pada tahap sebelum ini. Sekarang kita akan tambahkan tombol **Buat Alamat** yang diletakkan pada sisi kanan Toolbar. Untuk membuatnya ikuti langkah berikut:
+1. Tambahkan CSS pada file **app.component.css **dengan kode berikut ini:
 
-![image](https://user-images.githubusercontent.com/62318660/80226146-33b53d00-8676-11ea-8e0a-e11b2d68fb13.png)
+   ![image](https://user-images.githubusercontent.com/62318660/80226146-33b53d00-8676-11ea-8e0a-e11b2d68fb13.png)
 
-2.	Tambahkan modul komponen Button pada app.module.ts
+2. Tambahkan modul komponen Button pada **app.module.ts**
 
- 
+   ![image](https://user-images.githubusercontent.com/62318660/80226210-4465b300-8676-11ea-8ef6-94ae66101962.png)
 
-![image](https://user-images.githubusercontent.com/62318660/80226210-4465b300-8676-11ea-8ef6-94ae66101962.png)
+3. Tambahkan button pada app.component.html didalam Toolbar
 
-3.	Tambahkan button pada app.component.html didalam Toolbar
+   ![image](https://user-images.githubusercontent.com/62318660/80226240-4fb8de80-8676-11ea-9e0a-5e110cc1d38b.png)
 
- 
-
-
-![image](https://user-images.githubusercontent.com/62318660/80226240-4fb8de80-8676-11ea-9e0a-5e110cc1d38b.png)
-
-8. Membuat Card Daftar Alamat
+### 8. Membuat Card Daftar Alamat
 
 Card daftar alamat digunakan untuk menampilkan data alamat. Komponen yang dugunakan adalah Card, List, Icon, dan Button.
 
-1.	Memasukkan komponen Card, List, dan Icon kedalam app.module.ts
+1. Memasukkan komponen Card, List, dan Icon kedalam **app.module.ts**
 
+   ![image](https://user-images.githubusercontent.com/62318660/80226284-5e06fa80-8676-11ea-870e-3a2a51058318.png)
+
+2. Membuat desain card pada `app.component.html`. Gambar pada `matListAvatar` mengarah pada folder `src/assets`. Oleh sebab itu Anda perlu menambahkan gambar dengan nama `avatar.png` agar gambar tersebut muncul sebagai avatar pada list yang dibuat.
  
+   ![image](https://user-images.githubusercontent.com/62318660/80226410-85f65e00-8676-11ea-9f3d-9a946ca47a17.png)
 
+3. Menambahkan CSS pada app.component.css. CSS .container akan membuat tampilan card memiliki batas 100px di kanan dan kiri serta batas 50px di atas dan bawah.
 
-![image](https://user-images.githubusercontent.com/62318660/80226284-5e06fa80-8676-11ea-870e-3a2a51058318.png)
+   ![image](https://user-images.githubusercontent.com/62318660/80226460-9575a700-8676-11ea-969a-435e4340a903.png)
 
-2.	Membuat desain card pada app.component.html. Gambar pada matListAvatar mengarah pada folder src/assets. Oleh sebab itu Anda perlu menambahkan gambar dengan nama avatar.png agar gambar tersebut muncul sebagai avatar pada list yang dibuat.
- 
+**Membuat List Menu**
 
-![image](https://user-images.githubusercontent.com/62318660/80226410-85f65e00-8676-11ea-9f3d-9a946ca47a17.png)
-
-3.	Menambahkan CSS pada app.component.css. CSS .container akan membuat tampilan card memiliki batas 100px di kanan dan kiri serta batas 50px di atas dan bawah.
-
- 
-
-
-![image](https://user-images.githubusercontent.com/62318660/80226460-9575a700-8676-11ea-969a-435e4340a903.png)
-
-Membuat List Menu
 List menu merupakan komponen Material Desain untuk menampilkan daftar menu dalam tampilan popup yang muncul setelah sebuah tombol ditekan. Daftar menu yang akan kita tampilkan adalah DETAIL, EDIT, dan DELETE. Untuk lebih detail, lihat referensi pada https://material.angular.io/components/menu/examples.
 
  
