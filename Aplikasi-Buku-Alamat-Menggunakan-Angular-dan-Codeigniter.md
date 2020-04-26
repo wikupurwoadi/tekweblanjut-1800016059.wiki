@@ -487,5 +487,5 @@ File-file di atas merupakan file hasil deployment Angular yang dapat dijalankan 
 
 ![image](https://user-images.githubusercontent.com/62318660/80314086-6c414c00-8819-11ea-877e-e70f35b20a8c.png)
 
-Ketika ingin menambahkan alamat baru terjadi error seperti pada gambar diatas, ternyata setelah dicari tahu error tersebut muncul dikarenakan tidak adanya 
+Ketika ingin menambahkan alamat baru terjadi error seperti pada gambar diatas, ternyata setelah dicari tahu error tersebut muncul dikarenakan tidak adanya kolom kodepos pada database. 
 
