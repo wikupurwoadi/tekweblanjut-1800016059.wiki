@@ -484,6 +484,8 @@ Perintah tersebut akan menciptakan folder dist pada proyek Angular.
 File-file di atas merupakan file hasil deployment Angular yang dapat dijalankan di berbagai lingkungan misalnya web, ekstensi Chrome, aplikasi desktop, maupun aplikasi mobile. Pindahkan isi folder tersebut pada folder `htdocs` pada Xampp. Pastikan nama folder pada `htdocs` adalah `buku-alamat`. Akses melalui browser dengan alamat `localhost/buku-alamat`. Itulah aplikasi Angular pertama Anda yang berhasil didistribusikan dalam web.
 
 **Error**
- 
+
+![image](https://user-images.githubusercontent.com/62318660/80314086-6c414c00-8819-11ea-877e-e70f35b20a8c.png)
+
 Ketika ingin menambahkan alamat baru terjadi error seperti pada gambar diatas, ternyata setelah dicari tahu error tersebut muncul dikarenakan tidak adanya 
 
